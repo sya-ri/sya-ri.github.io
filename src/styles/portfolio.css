@@ -121,6 +121,7 @@ button:focus-visible,
 }
 #portfolio[data-layout="horizontal"] {
   --lane-height: 110px;
+  --slide-height: calc(100cqb - var(--lane-height));
   display: flex;
   flex-direction: column;
   height: 100svh;
@@ -128,9 +129,12 @@ button:focus-visible,
 #portfolio[data-layout="horizontal"] .signature {
   flex: none;
 }
-#portfolio[data-layout="horizontal"] .work-grid {
+#portfolio[data-layout="horizontal"] .gallery-track {
   width: max-content;
   height: 100%;
+}
+#portfolio[data-layout="horizontal"] .work-grid {
+  height: calc(100% - var(--lane-height));
   grid-auto-flow: column;
   grid-auto-columns: calc(100cqi - 8px);
   grid-template-rows: minmax(0, 1fr);
@@ -149,11 +153,13 @@ button:focus-visible,
 #portfolio[data-layout="horizontal"] .walk-lane {
   --floor: 6px;
   display: block;
-  position: relative;
-  flex: 0 0 var(--lane-height);
+  position: sticky;
+  inset-inline-start: 0;
+  inline-size: 100cqi;
+  block-size: var(--lane-height);
 }
 #portfolio[data-layout="horizontal"] .portrait-switch {
-  width: min(100%, 310px, max(44px, 100cqb - 8px));
+  width: min(100%, 310px, max(44px, var(--slide-height) - 8px));
 }
 #portfolio[data-layout="horizontal"] .project-preview {
   max-height: 100%;
@@ -174,7 +180,7 @@ button:focus-visible,
   min-height: 0;
 }
 #portfolio[data-layout="horizontal"] .example-image img {
-  max-height: clamp(28px, 24cqb, 115px);
+  max-height: clamp(28px, var(--slide-height) * 0.24, 115px);
   object-fit: contain;
   object-position: left top;
 }
@@ -409,7 +415,7 @@ button:focus-visible,
     gap: 8px;
   }
   #portfolio[data-layout="horizontal"] .example-image img {
-    max-height: clamp(24px, 16cqb, 86px);
+    max-height: clamp(24px, var(--slide-height) * 0.16, 86px);
   }
 }
 @media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) {

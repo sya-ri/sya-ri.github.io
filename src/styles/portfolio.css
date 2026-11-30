@@ -445,7 +445,7 @@ button:focus-visible,
     max-width: 44rem;
     margin-inline: auto;
     padding: 0;
-    gap: clamp(40px, 9vw, 68px);
+    gap: clamp(80px, 18vw, 136px);
   }
   .work {
     scroll-margin-block-start: 12px;
@@ -457,7 +457,7 @@ button:focus-visible,
     grid-template-columns: minmax(0, 1fr) 38%;
     grid-template-areas: "name portrait" "role portrait" "socials socials";
     gap: 6px 10px;
-    padding-top: clamp(28px, 6vw, 48px);
+    padding-top: clamp(56px, 12vw, 96px);
   }
   .bio {
     display: contents;

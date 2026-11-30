@@ -61,20 +61,22 @@ const sharingImage = new URL("/images/portfolio.png", canonical);
         </nav>
       </header>
       <main class="reader" aria-label="Portfolio" tabindex="0">
-        <div class="work-grid">
-          <About />
-          {activities.map((activity) => (
-            <ActivitySlide activity={activity} />
-          ))}
-          {projects.map((project) => (
-            <ProjectSlide project={project} />
-          ))}
-          {libraries.map((library) => (
-            <LibrarySlide library={library} />
-          ))}
+        <div class="gallery-track">
+          <div class="work-grid">
+            <About />
+            {activities.map((activity) => (
+              <ActivitySlide activity={activity} />
+            ))}
+            {projects.map((project) => (
+              <ProjectSlide project={project} />
+            ))}
+            {libraries.map((library) => (
+              <LibrarySlide library={library} />
+            ))}
+          </div>
+          <Traveler />
         </div>
       </main>
-      <Traveler />
     </div>
     <script>
       import "../scripts/gallery";

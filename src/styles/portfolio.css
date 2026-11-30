@@ -418,6 +418,25 @@ button:focus-visible,
     max-height: clamp(24px, var(--slide-height) * 0.16, 86px);
   }
 }
+@media (max-height: 400px) {
+  #portfolio[data-layout="horizontal"] {
+    --lane-height: 0px;
+  }
+  #portfolio[data-layout="horizontal"] .walk-lane {
+    display: none;
+  }
+}
+@media (max-height: 280px) {
+  #portfolio[data-layout="horizontal"] .work-heading {
+    margin-block-start: 0;
+  }
+  #portfolio[data-layout="horizontal"] .library-description {
+    margin-block: 0 4px;
+  }
+  #portfolio[data-layout="horizontal"] .examples {
+    gap: 4px;
+  }
+}
 @media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) {
   :root {
     scroll-padding-block: 3.5rem max(12px, env(safe-area-inset-bottom));

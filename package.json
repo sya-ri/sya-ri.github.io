@@ -12,16 +12,16 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@fontsource-variable/dm-sans": "6.0.0",
-    "@fontsource/ibm-plex-mono": "6.0.0",
-    "astro": "7.5.3",
+    "@fontsource-variable/dm-sans": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "astro": "7.5.4",
     "sharp": "0.35.6",
-    "shiki": "4.8.2"
+    "shiki": "4.8.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/compiler-rs": "0.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typescript": "^6.0.3",
     "vite-plus": "1.12.0"
   },

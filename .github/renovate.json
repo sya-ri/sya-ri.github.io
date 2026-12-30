@@ -1,4 +1,16 @@
 {
-  "extends": ["config:base"],
-  "automerge": true
+  "extends": ["config:recommended"],
+  "automerge": true,
+  "packageRules": [
+    {
+      "matchDatasources": ["npm"],
+      "minimumReleaseAge": "1 day"
+    },
+    {
+      "description": "Keep TypeScript 6 while astro check requires it.",
+      "matchFileNames": ["package.json"],
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
+    }
+  ]
 }

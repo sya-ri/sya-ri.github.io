@@ -1,13 +1,14 @@
 minimumReleaseAgeExclude:
-  - "@voidzero-dev/vite-plus-core@8.3.8001"
-  - "@voidzero-dev/vite-plus-darwin-arm64@1.8.0"
-  - "@voidzero-dev/vite-plus-darwin-x64@1.8.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-gnu@1.8.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-musl@1.8.0"
-  - "@voidzero-dev/vite-plus-linux-x64-gnu@1.8.0"
-  - "@voidzero-dev/vite-plus-linux-x64-musl@1.8.0"
-  - "@voidzero-dev/vite-plus-win32-arm64-msvc@1.8.0"
-  - "@voidzero-dev/vite-plus-win32-x64-msvc@1.8.0"
-  - vite-plus@1.8.0
+  - "@astrojs/runtime@0.1.6"
+  - "@astrojs/vite-plugin-astro@0.1.9"
+  - "@shikijs/core@4.8.3"
+  - "@shikijs/engine-javascript@4.8.3"
+  - "@shikijs/engine-oniguruma@4.8.3"
+  - "@shikijs/langs@4.8.3"
+  - "@shikijs/primitive@4.8.3"
+  - "@shikijs/themes@4.8.3"
+  - "@shikijs/types@4.8.3"
+  - astro@7.5.4
+  - shiki@4.8.3
 overrides:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
